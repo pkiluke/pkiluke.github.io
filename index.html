@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>secnotes — Security Research & Writeups</title>
+  <meta name="description" content="Cybersecurity research, vulnerability analysis, and red/blue team notes.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="site-title">secnotes</a>
+    <nav>
+      <a href="index.html">posts</a>
+      <a href="https://github.com/your-username" target="_blank" rel="noopener">github</a>
+      <a href="#pgp">pgp</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <strong>$ whoami</strong><br>
+      Security researcher writing about vulnerability analysis, reverse engineering, and defensive architecture.
+    </section>
+
+    <ul class="post-list">
+      <li class="post-item">
+        <div class="post-meta">
+          2026-12-02
+          <span class="tag">exploit-dev</span>
+          <span class="tag">linux</span>
+        </div>
+        <h2 class="post-title">
+          <a href="posts/cve-analysis.html">Analyzing a Heap Overflow in Custom HTTP Parsers</a>
+        </h2>
+        <p class="post-summary">
+          A walkthrough of root-cause analysis, crash triage with GDB, and writing a reliable proof-of-concept exploit.
+        </p>
+      </li>
+
+      <li class="post-item">
+        <div class="post-meta">
+          2026-11-18
+          <span class="tag">blue-team</span>
+          <span class="tag">detection</span>
+        </div>
+        <h2 class="post-title">
+          <a href="#">Detecting Living-off-the-Land Binaries via Sysmon</a>
+        </h2>
+        <p class="post-summary">
+          Tuning behavioral rules to catch anomalous child processes spawned by signed Windows utilities without alert fatigue.
+        </p>
+      </li>
+    </ul>
+  </main>
+
+  <footer id="pgp">
+    <span>PGP: 0x4F9A 81C2 77D0 E112</span>
+    <span>Hosted on GitHub Pages</span>
+  </footer>
+</body>
+</html>
